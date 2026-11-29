@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-11-29T02:45:29.264Z",
- "data": "2026-11-28",
+ "coletadoEm": "2026-11-29T18:59:01.868Z",
+ "data": "2026-11-29",
  "totais": {
   "livelo": 241,
   "esfera": 156,
@@ -1141,13 +1141,13 @@
     "regra": "2 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 9,
-    "pontosBase": 2,
+    "pontosPorReal": 1,
+    "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/centauro/e000100665",
-    "regra": "Até 9 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -1244,13 +1244,13 @@
     "viagem"
    ],
    "livelo": {
-    "pontosPorReal": 5,
+    "pontosPorReal": 1,
     "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "escopo": "loja toda",
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/civitatis/CIV",
-    "regra": "Até 5 pontos por real"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -2416,13 +2416,13 @@
     "outros"
    ],
    "livelo": {
-    "pontosPorReal": 8,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 12,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/foco/FOC",
-    "regra": "8 pontos por real · Clube Livelo: 12"
+    "regra": "2 pontos por real"
    },
    "esfera": null
   },
@@ -4208,13 +4208,13 @@
     "regra": "2 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 12,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/movida/e000100025",
-    "regra": "Até 12 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -4487,13 +4487,13 @@
     "regra": "4 pontos por real · Clube Livelo: 8"
    },
    "esfera": {
-    "pontosPorReal": 8,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/oboticario/e000100707",
-    "regra": "Até 8 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -4652,13 +4652,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/pague-menos/e000100583",
-    "regra": "Até 3 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -5160,13 +5160,13 @@
     "regra": "2 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 5,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/renner/e000100180",
-    "regra": "Até 5 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -6188,9 +6188,9 @@
    },
    "esfera": {
     "pontosPorReal": 6,
-    "pontosBase": 1,
+    "pontosBase": 6,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/vivara/e000100715",
     "regra": "Até 6 pontos a cada real"
