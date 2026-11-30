@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-11-30T03:04:02.712Z",
+ "coletadoEm": "2026-11-30T23:53:16.635Z",
  "data": "2026-11-30",
  "totais": {
-  "livelo": 240,
+  "livelo": 242,
   "esfera": 156,
-  "lojas": 336
+  "lojas": 337
  },
  "lojas": [
   {
@@ -84,13 +84,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 4,
-    "pontosBase": 3,
+    "pontosPorReal": 1,
+    "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/adidas/e000100725",
-    "regra": "Até 4 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -1071,13 +1071,13 @@
     "infantil"
    ],
    "livelo": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 6,
     "pontosBase": 3,
     "escopo": "loja toda",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carters/CTS",
-    "regra": "3 pontos por real"
+    "regra": "6 pontos por real"
    },
    "esfera": null
   },
@@ -1348,13 +1348,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 12,
+    "pontosPorReal": 11,
     "pontosBase": 11,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/coffeemais/e000100414",
-    "regra": "Até 12 pontos a cada real"
+    "regra": "Até 11 pontos a cada real"
    }
   },
   {
@@ -1399,13 +1399,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 18,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/conchaytoro/e000100636",
-    "regra": "até 18 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -1632,13 +1632,13 @@
     "regra": "4 pontos por dólar"
    },
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 3,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/decolar/e000100402",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "Até 3 pontos a cada real"
    }
   },
   {
@@ -1936,13 +1936,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/e-lens/e000100499",
-    "regra": "Até 3 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -2855,13 +2855,13 @@
     "regra": "Até 5 pontos por real · Clube Livelo: 7"
    },
    "esfera": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
+    "pontosPorReal": 5,
+    "pontosBase": 4,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/hoteiscom/e000100148",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "De 4 a 5 pontos a cada real"
    }
   },
   {
@@ -3088,7 +3088,15 @@
    "categorias": [
     "casa"
    ],
-   "livelo": null,
+   "livelo": {
+    "pontosPorReal": 5,
+    "pontosBase": 1,
+    "escopo": "até (varia por produto ou categoria)",
+    "promocao": true,
+    "pontosClube": 6,
+    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/karsten/KRS",
+    "regra": "Até 5 pontos por real · Clube Livelo: 6"
+   },
    "esfera": {
     "pontosPorReal": 5,
     "pontosBase": 1,
@@ -3235,13 +3243,13 @@
     "regra": "5 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/lacoste/e000100721",
-    "regra": "Até 3 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -3608,13 +3616,13 @@
     "regra": "1 ponto por real"
    },
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 6,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/loccitane-au-bresil/e000100489",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "Até 6 pontos a cada real"
    }
   },
   {
@@ -3625,13 +3633,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 6,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/loccitane-en-provence/e000100490",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "Até 6 pontos a cada real"
    }
   },
   {
@@ -4037,13 +4045,13 @@
     "regra": "Até 6 pontos por real · Clube Livelo: 8"
    },
    "esfera": {
-    "pontosPorReal": 10,
+    "pontosPorReal": 11,
     "pontosBase": 10,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/mistral/e000100108",
-    "regra": "Até 10 pontos a cada real"
+    "regra": "Até 11 pontos a cada real"
    }
   },
   {
@@ -4218,13 +4226,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 16,
-    "pontosBase": 16,
+    "pontosPorReal": 2,
+    "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/multi/e000100435",
-    "regra": "Até 16 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -4795,13 +4803,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 40,
-    "pontosBase": 30,
+    "pontosPorReal": 6,
+    "pontosBase": 6,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/petlove-saude/e000100360",
-    "regra": "Até 40 pontos a cada real"
+    "regra": "Até 6 pontos a cada real"
    }
   },
   {
@@ -5178,13 +5186,13 @@
     "regra": "15 pontos por dólar"
    },
    "esfera": {
-    "pontosPorReal": 5,
+    "pontosPorReal": 15,
     "pontosBase": 2,
     "escopo": "por dólar",
     "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/rentcars/e000100485",
-    "regra": "Até 5 pontos a cada dolar"
+    "regra": "Até 15 pontos a cada dolar"
    }
   },
   {
@@ -5236,13 +5244,13 @@
     "moda"
    ],
    "livelo": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 6,
     "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
+    "escopo": "até (varia por produto ou categoria)",
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/riachuelo/RCH",
-    "regra": "3 pontos por real"
+    "regra": "Até 6 pontos por real"
    },
    "esfera": {
     "pontosPorReal": 5,
@@ -5251,7 +5259,7 @@
     "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/riachuelo/e000100281",
-    "regra": "Até 5 pontos a cada real"
+    "regra": "Até 4 pontos a cada real"
    }
   },
   {
@@ -6154,13 +6162,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 12,
-    "pontosBase": 12,
+    "pontosPorReal": 2,
+    "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/utensilios-do-chef/e000100353",
-    "regra": "Até 12 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -6179,13 +6187,13 @@
     "regra": "Até 8 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 6,
+    "pontosPorReal": 7,
     "pontosBase": 6,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/vivara/e000100715",
-    "regra": "Até 6 pontos a cada real"
+    "regra": "Até 7 pontos a cada real"
    }
   },
   {
@@ -6267,13 +6275,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 10,
-    "pontosBase": 10,
+    "pontosPorReal": 2,
+    "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/world-wine/e000100293",
-    "regra": "Até 10 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -6356,6 +6364,23 @@
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/zeedog/ZDG",
+    "regra": "2 pontos por real"
+   },
+   "esfera": null
+  },
+  {
+   "slug": "zupper",
+   "nome": "Zupper",
+   "categorias": [
+    "outros"
+   ],
+   "livelo": {
+    "pontosPorReal": 2,
+    "pontosBase": 1,
+    "escopo": "loja toda",
+    "promocao": true,
+    "pontosClube": null,
+    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/zupper/ZUP",
     "regra": "2 pontos por real"
    },
    "esfera": null
