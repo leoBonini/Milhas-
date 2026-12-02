@@ -1,8 +1,8 @@
 {
- "coletadoEm": "2026-12-02T13:35:52.526Z",
+ "coletadoEm": "2026-12-02T17:09:49.528Z",
  "data": "2026-12-02",
  "totais": {
-  "livelo": 242,
+  "livelo": 241,
   "esfera": 155,
   "lojas": 336
  },
@@ -1677,19 +1677,11 @@
   },
   {
    "slug": "disney",
-   "nome": "Disney",
+   "nome": "Disney+",
    "categorias": [
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/disney/AFI",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
