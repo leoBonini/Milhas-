@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-03T13:04:13.676Z",
+ "coletadoEm": "2026-12-03T17:52:19.931Z",
  "data": "2026-12-03",
  "totais": {
   "livelo": 239,
@@ -1244,13 +1244,13 @@
     "viagem"
    ],
    "livelo": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 3,
     "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
+    "escopo": "até (varia por produto ou categoria)",
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/civitatis/CIV",
-    "regra": "1 ponto por real"
+    "regra": "Até 3 pontos por real"
    },
    "esfera": null
   },
@@ -4278,13 +4278,13 @@
     "regra": "Até 4 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 8,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/natura/e000100135",
-    "regra": "Até 8 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -6327,6 +6327,116 @@
   }
  ],
  "transferencias": [
+  {
+   "programa": "esfera",
+   "destino": "Aeroméxico Rewards",
+   "paridade": "3,5:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/aeromexico-rewards/e000100738"
+  },
+  {
+   "programa": "esfera",
+   "destino": "ALL Accor",
+   "paridade": "3,5:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/all-accor/e000100158"
+  },
+  {
+   "programa": "esfera",
+   "destino": "Azul Fidelidade",
+   "paridade": "1:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/azul-fidelidade/e000100002"
+  },
+  {
+   "programa": "esfera",
+   "destino": "Copa ConnectMiles",
+   "paridade": "3:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/copa-airlines/e000100695"
+  },
+  {
+   "programa": "esfera",
+   "destino": "Flying Blue",
+   "paridade": "3,5:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/flying-blue/e000100730"
+  },
+  {
+   "programa": "esfera",
+   "destino": "Iberia Plus",
+   "paridade": "2:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/iberia-plus/e000100072"
+  },
+  {
+   "programa": "esfera",
+   "destino": "IHG One Rewards",
+   "paridade": "2:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/ihg-one-rewards/e000100736"
+  },
+  {
+   "programa": "esfera",
+   "destino": "LATAM Pass",
+   "paridade": "1:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/latam-pass/e000100101"
+  },
+  {
+   "programa": "esfera",
+   "destino": "Smiles",
+   "paridade": "1:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/smiles/e000100001"
+  },
+  {
+   "programa": "esfera",
+   "destino": "TAP Miles&Go",
+   "paridade": "2,7:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/tap-miles-and-go/e000100732"
+  },
+  {
+   "programa": "esfera",
+   "destino": "Turkish Miles&Smiles",
+   "paridade": "4,5:1",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
+   "url": "https://www.esfera.com.vc/p/turkish-miles-and-go/e000200000"
+  },
   {
    "programa": "livelo",
    "destino": "LATAM Pass",
