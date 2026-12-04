@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-04T19:33:29.279Z",
+ "coletadoEm": "2026-12-04T22:59:45.328Z",
  "data": "2026-12-04",
  "totais": {
   "livelo": 238,
@@ -1332,11 +1332,11 @@
    "livelo": {
     "pontosPorReal": 3,
     "pontosBase": 3,
-    "escopo": "loja toda",
+    "escopo": "até (varia por produto ou categoria)",
     "promocao": true,
     "pontosClube": 6,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/coffee-mais/CFF",
-    "regra": "3 pontos por real · Clube Livelo: 6"
+    "regra": "Até 3 pontos por real · Clube Livelo: 6"
    },
    "esfera": null
   },
