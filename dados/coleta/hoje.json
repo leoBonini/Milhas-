@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-12-04T22:59:45.328Z",
- "data": "2026-12-04",
+ "coletadoEm": "2026-12-05T03:15:18.152Z",
+ "data": "2026-12-05",
  "totais": {
   "livelo": 238,
   "esfera": 155,
@@ -596,13 +596,13 @@
     "servicos"
    ],
    "livelo": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 7,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/beep/BEP",
-    "regra": "1 ponto por real"
+    "regra": "7 pontos por real"
    },
    "esfera": null
   },
@@ -1036,13 +1036,13 @@
     "mercado"
    ],
    "livelo": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour/CRM",
-    "regra": "3 pontos por real"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -1536,13 +1536,13 @@
     "moda"
    ],
    "livelo": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 6,
     "pontosBase": 2,
     "escopo": "loja toda",
     "promocao": true,
     "pontosClube": 8,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/crocs/CRO",
-    "regra": "2 pontos por real · Clube Livelo: 8"
+    "regra": "6 pontos por real · Clube Livelo: 8"
    },
    "esfera": null
   },
@@ -1623,13 +1623,13 @@
     "servicos"
    ],
    "livelo": {
-    "pontosPorReal": 4,
+    "pontosPorReal": 6,
     "pontosBase": 6,
     "escopo": "por dólar",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/decolar/DCR",
-    "regra": "Até 4 pontos por dólar"
+    "regra": "Até 6 pontos por dólar"
    },
    "esfera": {
     "pontosPorReal": 1,
@@ -2291,13 +2291,13 @@
     "saude"
    ],
    "livelo": {
-    "pontosPorReal": 7,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 9,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/farmacias-app/NCC",
-    "regra": "7 pontos por real · Clube Livelo: 9"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -2926,10 +2926,10 @@
     "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 6,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/individual/IND",
-    "regra": "1 ponto por real · Clube Livelo: 6"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -6453,10 +6453,10 @@
    "programa": "livelo",
    "destino": "Azul Fidelidade",
    "paridade": null,
-   "bonusPercentual": 100,
-   "bonusMinimo": 40,
-   "validaAte": "2026-12-04",
-   "campanha": "Válida das 9h do dia 02/12 às 23h59 de 04/12/26. 40% para todos clientes; 70% para clientes Clube Azul; 75% de bônus para clientes Clube Azul com mais de 6 e menos de 12 meses de assinatura; 80% de bônus para clientes Clube Azul com 12 a 35 meses de assinatura; 90% de bônus para clientes Clube Azul com 36 a 59 meses de assinatura; 100% de bônus para clientes Clube Azul com mais de 60 meses de assinatura. Bônus limitado a 300. 000 pontos por CPF. Limite de pontos bônus por tempo de Clube: 100. 00",
+   "bonusPercentual": 0,
+   "bonusMinimo": 0,
+   "validaAte": null,
+   "campanha": null,
    "url": "https://www.livelo.com.br/livelo-para-parceiros/azul/AZLTransfer"
   }
  ]
