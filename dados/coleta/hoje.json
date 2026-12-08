@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-08T07:22:23.190Z",
+ "coletadoEm": "2026-12-08T22:11:11.134Z",
  "data": "2026-12-08",
  "totais": {
   "livelo": 238,
@@ -622,13 +622,13 @@
     "regra": "Até 8 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 7,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/beleza-na-web/e000100477",
-    "regra": "1 pontos a cada real"
+    "regra": "7 pontos a cada real"
    }
   },
   {
@@ -1399,13 +1399,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 24,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/conchaytoro/e000100636",
-    "regra": "Até 2 pontos a cada real"
+    "regra": "Até 24 pontos a cada real"
    }
   },
   {
@@ -2925,13 +2925,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
+    "pontosPorReal": 14,
+    "pontosBase": 14,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/insider/e000100341",
-    "regra": "Até 3 pontos a cada real"
+    "regra": "Até 14 pontos a cada real"
    }
   },
   {
@@ -4778,13 +4778,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
+    "pontosPorReal": 10,
+    "pontosBase": 5,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/polishop/e000100264",
-    "regra": "Até 3 pontos a cada real"
+    "regra": "Até 10 pontos a cada real"
    }
   },
   {
@@ -5100,13 +5100,13 @@
     "regra": "6 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 10,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/renner/e000100180",
-    "regra": "Até 2 pontos a cada real"
+    "regra": "Até 10 pontos a cada real"
    }
   },
   {
@@ -5126,13 +5126,13 @@
     "regra": "15 pontos por dólar"
    },
    "esfera": {
-    "pontosPorReal": 10,
+    "pontosPorReal": 20,
     "pontosBase": 2,
     "escopo": "por dólar",
     "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/rentcars/e000100485",
-    "regra": "Até 2 pontos a cada dolar"
+    "regra": "Até 20 pontos a cada dolar"
    }
   },
   {
@@ -6067,13 +6067,13 @@
     "regra": "2 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 12,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/unidas/e000100109",
-    "regra": "Até 2 pontos a cada real"
+    "regra": "Até 12 pontos a cada real"
    }
   },
   {
@@ -6102,13 +6102,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 10,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/utensilios-do-chef/e000100353",
-    "regra": "Até 2 pontos a cada real"
+    "regra": "Até 10 pontos a cada real"
    }
   },
   {
@@ -6215,13 +6215,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 10,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/world-wine/e000100293",
-    "regra": "Até 2 pontos a cada real"
+    "regra": "Até 10 pontos a cada real"
    }
   },
   {
