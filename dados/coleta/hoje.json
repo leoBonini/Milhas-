@@ -1,46 +1,12 @@
 {
- "coletadoEm": "2026-12-10T01:14:46.969Z",
- "data": "2026-12-09",
+ "coletadoEm": "2026-12-10T06:06:47.913Z",
+ "data": "2026-12-10",
  "totais": {
-  "livelo": 238,
+  "livelo": 51,
   "esfera": 155,
-  "lojas": 333
+  "lojas": 194
  },
  "lojas": [
-  {
-   "slug": "abc-da-construcao",
-   "nome": "ABC da Construcao",
-   "categorias": [
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": 5,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/abc-da-construcao/ABC",
-    "regra": "Até 1 ponto por real · Clube Livelo: 5"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "abelha-rainha",
-   "nome": "Abelha Rainha",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/abelha-rainha/BLH",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
   {
    "slug": "acer",
    "nome": "ACER",
@@ -55,23 +21,6 @@
     "pontosClube": 4,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/acer/ACE",
     "regra": "2 pontos por real · Clube Livelo: 4"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "adcos",
-   "nome": "ADCOS",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/adcos/SPA",
-    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -92,23 +41,6 @@
     "url": "https://www.esfera.com.vc/p/adidas/e000100725",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "agaxtur-cruzeiros",
-   "nome": "Agaxtur Cruzeiros",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/cruzeiros-agaxtur/AGX",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "agaxtur-viagens-e-turismo",
@@ -184,23 +116,6 @@
    }
   },
   {
-   "slug": "allianz",
-   "nome": "Allianz",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/allianz/ALZ",
-    "regra": "4 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "alura",
    "nome": "Alura",
    "categorias": [
@@ -244,40 +159,6 @@
    "esfera": null
   },
   {
-   "slug": "amobeleza",
-   "nome": "AMOBELEZA",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/amobeleza/AMO",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "angeloni",
-   "nome": "Angeloni",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/angeloni/AGE",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "animale",
    "nome": "Animale",
    "categorias": [
@@ -293,23 +174,6 @@
     "url": "https://www.esfera.com.vc/p/x/e000100766",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "aramis",
-   "nome": "Aramis",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/aramis/ARA",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "artwalk",
@@ -331,20 +195,12 @@
   },
   {
    "slug": "asics",
-   "nome": "Asics",
+   "nome": "ASICS",
    "categorias": [
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/asics/ACS",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -370,23 +226,6 @@
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/assinatura-coffemais/ASS",
     "regra": "6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "assist-card-seguro-viagem",
-   "nome": "Assist Card Seguro-Viagem",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 12,
-    "pontosBase": 10,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/assist-card-seguros/ASC",
-    "regra": "12 pontos por real"
    },
    "esfera": null
   },
@@ -427,37 +266,12 @@
    }
   },
   {
-   "slug": "avis",
-   "nome": "Avis",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 5,
-    "pontosBase": 5,
-    "escopo": "por dólar",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/avis/VNT",
-    "regra": "5 pontos por dólar"
-   },
-   "esfera": null
-  },
-  {
    "slug": "avon",
    "nome": "Avon",
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/avon/AVN",
-    "regra": "Até 6 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -505,74 +319,6 @@
    }
   },
   {
-   "slug": "bagaggio",
-   "nome": "Bagaggio",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bagaggio/BAG",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "baianao",
-   "nome": "Baianão",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/baianao/BNM",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "beach-park-hospedagens",
-   "nome": "Beach Park Hospedagens",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/beach-park/BPK",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "beach-park-ingressos",
-   "nome": "Beach Park Ingressos",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/beach-park/BHP",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "beautique-cosmeticos",
    "nome": "Beautique Cosméticos",
    "categorias": [
@@ -590,37 +336,12 @@
    }
   },
   {
-   "slug": "beep",
-   "nome": "Beep",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/beep/BEP",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "beleza-na-web",
-   "nome": "Beleza na web",
+   "nome": "Beleza na Web",
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 5,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/beleza-na-web/BLZ",
-    "regra": "Até 5 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 7,
     "pontosBase": 1,
@@ -632,123 +353,13 @@
    }
   },
   {
-   "slug": "beto-carrero-world",
-   "nome": "Beto Carrero World",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 8,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/beto-carrero/JBW",
-    "regra": "Até 8 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "beyoung",
-   "nome": "Beyoung",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/beyoung/BYG",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "bibi",
-   "nome": "Bibi",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bibi-calcados/BBB",
-    "regra": "6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "bo-bo",
-   "nome": "BO.BÔ",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bobo/RBO",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "bobstore",
-   "nome": "Bobstore",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bobstore/IBB",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "bombay-herbs-e-spices",
-   "nome": "Bombay Herbs & Spices",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bombay-herbse-spices/BBH",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "booking-com",
-   "nome": "Booking com",
+   "nome": "Booking.com",
    "categorias": [
     "viagem",
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
-    "escopo": "por dólar",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/booking/BOK",
-    "regra": "4 pontos por dólar"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 4,
     "pontosBase": 4,
@@ -773,23 +384,6 @@
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bradesco-capitalizacao/CLZ",
     "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "bradesco-consorcios",
-   "nome": "Bradesco Consórcios",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 30,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bradesco-consorcios/BCS",
-    "regra": "30 pontos por real"
    },
    "esfera": null
   },
@@ -855,57 +449,6 @@
    }
   },
   {
-   "slug": "buddha-spa",
-   "nome": "Buddha Spa",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/buddha-spa/BDH",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "budget",
-   "nome": "Budget",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 5,
-    "pontosBase": 5,
-    "escopo": "por dólar",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/budget/VBU",
-    "regra": "5 pontos por dólar"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "bulbe-energia",
-   "nome": "Bulbe Energia",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 12,
-    "pontosBase": 12,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/bulbe/BLB",
-    "regra": "12 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "buser",
    "nome": "Buser",
    "categorias": [
@@ -913,15 +456,7 @@
     "infantil",
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/buser/BSR",
-    "regra": "Até 2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 0.5,
     "pontosBase": 0.5,
@@ -933,21 +468,21 @@
    }
   },
   {
-   "slug": "cabana-magazine",
-   "nome": "Cabana Magazine",
+   "slug": "cea",
+   "nome": "C&A",
    "categorias": [
-    "casa"
+    "moda"
    ],
-   "livelo": {
+   "livelo": null,
+   "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
+    "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/cabana-magazine/GRM",
-    "regra": "Até 1 ponto por real"
-   },
-   "esfera": null
+    "url": "https://www.esfera.com.vc/p/cea/e000100476",
+    "regra": "Até 1 pontos a cada real"
+   }
   },
   {
    "slug": "cafe-l-or",
@@ -967,37 +502,12 @@
    }
   },
   {
-   "slug": "cafe-orfeu",
-   "nome": "Café Orfeu",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/cafe-orfeu/CFO",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "camicado",
    "nome": "Camicado",
    "categorias": [
     "casa"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/camicado/CMC",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -1036,93 +546,15 @@
     "mercado"
    ],
    "livelo": {
-    "pontosPorReal": 5,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour/CRM",
-    "regra": "5 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "carrefour-shopping",
-   "nome": "Carrefour Shopping",
-   "categorias": [
-    "eletronicos",
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour-shopping/CRF",
     "regra": "1 ponto por real"
    },
    "esfera": null
-  },
-  {
-   "slug": "carters",
-   "nome": "Carters",
-   "categorias": [
-    "infantil"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carters/CTS",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "casas-bahia",
-   "nome": "Casas Bahia",
-   "categorias": [
-    "eletronicos",
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/casas-bahia/CSB",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "cea",
-   "nome": "CEA",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/cea/CEA",
-    "regra": "4 pontos por real"
-   },
-   "esfera": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/cea/e000100476",
-    "regra": "Até 1 pontos a cada real"
-   }
   },
   {
    "slug": "centauro",
@@ -1131,15 +563,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/centauro/CEN",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -1169,23 +593,6 @@
    }
   },
   {
-   "slug": "cestas-michelli",
-   "nome": "Cestas Michelli",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/cestas-michelli/MCH",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "chocolat-du-jour",
    "nome": "Chocolat Du Jour",
    "categorias": [
@@ -1202,40 +609,6 @@
     "url": "https://www.esfera.com.vc/p/chocolat-du-jour/e000100340",
     "regra": "Até 2 pontos a cada real"
    }
-  },
-  {
-   "slug": "ciclic-seguro-celular",
-   "nome": "Ciclic Seguro Celular",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 4,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/ciclic-celular/CEL",
-    "regra": "6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "ciclic-seguro-viagem",
-   "nome": "Ciclic Seguro Viagem",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 30,
-    "pontosBase": 12,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/ciclic/CIC",
-    "regra": "30 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "civitatis",
@@ -1255,40 +628,6 @@
    "esfera": null
   },
   {
-   "slug": "claro",
-   "nome": "Claro",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 6,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/claro/CLA",
-    "regra": "6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "clickbus",
-   "nome": "ClickBus",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/clickbus/CLK",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "clube-bancorbras",
    "nome": "Clube Bancorbrás",
    "categorias": [
@@ -1297,11 +636,11 @@
    "livelo": {
     "pontosPorReal": 8,
     "pontosBase": 8,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
+    "escopo": "até (varia por produto ou categoria)",
+    "promocao": true,
+    "pontosClube": 10,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/clube-bancorbras/BCR",
-    "regra": "8 pontos por real"
+    "regra": "Até 8 pontos por real · Clube Livelo: 10"
    },
    "esfera": null
   },
@@ -1324,23 +663,6 @@
    }
   },
   {
-   "slug": "coffee-mais",
-   "nome": "Coffee Mais",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": 6,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/coffee-mais/CFF",
-    "regra": "Até 3 pontos por real · Clube Livelo: 6"
-   },
-   "esfera": null
-  },
-  {
    "slug": "coffee",
    "nome": "Coffee++",
    "categorias": [
@@ -1356,40 +678,6 @@
     "url": "https://www.esfera.com.vc/p/coffeemais/e000100414",
     "regra": "Até 11 pontos a cada real"
    }
-  },
-  {
-   "slug": "colcci",
-   "nome": "Colcci",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/colcci/GAM",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "coliseu",
-   "nome": "Coliseu",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/coliseu/CLS",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "concha-y-toro",
@@ -1422,23 +710,6 @@
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/embracon/EMB",
     "regra": "11 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "consorcio-magalu",
-   "nome": "Consórcio Magalu",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 30,
-    "pontosBase": 6,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/consorcio-magalu/MGC",
-    "regra": "Até 30 pontos por real"
    },
    "esfera": null
   },
@@ -1485,47 +756,13 @@
     "viagem"
    ],
    "livelo": {
-    "pontosPorReal": 5,
+    "pontosPorReal": 8,
     "pontosBase": 5,
     "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
+    "promocao": true,
+    "pontosClube": 10,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/coris/CRS",
-    "regra": "5 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "creditas",
-   "nome": "Creditas",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/creditas/CRD",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "crocs",
-   "nome": "Crocs",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/crocs/CRO",
-    "regra": "2 pontos por real"
+    "regra": "8 pontos por real · Clube Livelo: 10"
    },
    "esfera": null
   },
@@ -1535,15 +772,7 @@
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/dafiti/DAF",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -1579,15 +808,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/decathlon/DCH",
-    "regra": "Até 2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -1605,15 +826,7 @@
     "viagem",
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 6,
-    "escopo": "por dólar",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/decolar/DCR",
-    "regra": "Até 6 pontos por dólar"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -1642,23 +855,6 @@
    }
   },
   {
-   "slug": "democrata",
-   "nome": "Democrata",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/democrata/DMC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "disney",
    "nome": "Disney+",
    "categorias": [
@@ -1674,23 +870,6 @@
     "url": "https://www.esfera.com.vc/p/disney-plus/e000101058",
     "regra": "2 pontos a cada real"
    }
-  },
-  {
-   "slug": "divvino",
-   "nome": "Divvino",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/divvino/AGN",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "dolce-gusto",
@@ -1720,13 +899,13 @@
     "saude"
    ],
    "livelo": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 8,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
+    "promocao": true,
+    "pontosClube": 10,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/drogal/DRO",
-    "regra": "1 ponto por real"
+    "regra": "8 pontos por real · Clube Livelo: 10"
    },
    "esfera": {
     "pontosPorReal": 1,
@@ -1824,40 +1003,6 @@
    }
   },
   {
-   "slug": "drogarias-pacheco",
-   "nome": "Drogarias Pacheco",
-   "categorias": [
-    "saude"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/drogarias-pacheco/DPC",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "dudalina",
-   "nome": "Dudalina",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/dudalina/DDL",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "dufrio",
    "nome": "Dufrio",
    "categorias": [
@@ -1946,23 +1091,6 @@
    "esfera": null
   },
   {
-   "slug": "edp",
-   "nome": "EDP",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 6,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/edp/EDP",
-    "regra": "6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "efacil",
    "nome": "Efácil",
    "categorias": [
@@ -1981,23 +1109,6 @@
     "url": "https://www.esfera.com.vc/p/efacil/e000100712",
     "regra": "Até 1 pontos a cada 2 reais"
    }
-  },
-  {
-   "slug": "elbo",
-   "nome": "Elbo",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/elbo/ELB",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "electrolux",
@@ -2024,23 +1135,6 @@
     "url": "https://www.esfera.com.vc/p/electrolux/e000100727",
     "regra": "Até 1 pontos a cada 2 reais"
    }
-  },
-  {
-   "slug": "ellus",
-   "nome": "Ellus",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/ellus/ELS",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "emma",
@@ -2079,19 +1173,11 @@
   },
   {
    "slug": "epoca-cosmeticos",
-   "nome": "Época Cosméticos",
+   "nome": "Epoca Cosméticos",
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/epoca-cosmeticos/EPC",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -2125,15 +1211,7 @@
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/eudora/EUD",
-    "regra": "Até 6 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 5,
     "pontosBase": 5,
@@ -2143,23 +1221,6 @@
     "url": "https://www.esfera.com.vc/p/eudora/e000100478",
     "regra": "Até 5 pontos a cada real"
    }
-  },
-  {
-   "slug": "euro",
-   "nome": "Euro",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/euro/EUR",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "evino",
@@ -2177,24 +1238,6 @@
     "url": "https://www.esfera.com.vc/p/evino/e000100502",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "extra",
-   "nome": "Extra",
-   "categorias": [
-    "eletronicos",
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/extra/EXT",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "extrafarma",
@@ -2217,23 +1260,6 @@
    }
   },
   {
-   "slug": "faber-castell",
-   "nome": "Faber-Castell",
-   "categorias": [
-    "infantil"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/faber-castell/FBC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "farm-rio",
    "nome": "Farm Rio",
    "categorias": [
@@ -2249,40 +1275,6 @@
     "url": "https://www.esfera.com.vc/p/farm-rio/e000101050",
     "regra": "1 pontos a cada 1 real"
    }
-  },
-  {
-   "slug": "farmacia-pague-menos",
-   "nome": "Farmácia Pague Menos",
-   "categorias": [
-    "saude"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/farmacia-pague-menos/PAG",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "farmacias-app",
-   "nome": "Farmacias App",
-   "categorias": [
-    "saude"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/farmacias-app/NCC",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "farmacias-sao-joao",
@@ -2337,15 +1329,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/fila/FLA",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -2393,53 +1377,19 @@
    }
   },
   {
-   "slug": "foco",
-   "nome": "Foco",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/foco/FOC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "forever-liss",
-   "nome": "Forever Liss",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/forever-liss/LSS",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "fossil",
    "nome": "Fóssil",
    "categorias": [
     "moda"
    ],
    "livelo": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 8,
     "pontosBase": 2,
     "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
+    "promocao": true,
+    "pontosClube": 10,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/fossil/SCS",
-    "regra": "2 pontos por real"
+    "regra": "8 pontos por real · Clube Livelo: 10"
    },
    "esfera": null
   },
@@ -2462,56 +1412,13 @@
    }
   },
   {
-   "slug": "gazin",
-   "nome": "Gazin",
+   "slug": "gocase",
+   "nome": "Gocase",
    "categorias": [
     "eletronicos",
     "casa"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/gazin/GZN",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "giuliana-flores",
-   "nome": "Giuliana Flores",
-   "categorias": [
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": 5,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/giuliana-flores/GFL",
-    "regra": "3 pontos por real · Clube Livelo: 5"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "go-case",
-   "nome": "Go case",
-   "categorias": [
-    "eletronicos",
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/gocase/GCS",
-    "regra": "Até 2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -2547,15 +1454,7 @@
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/granado/CGN",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -2584,91 +1483,6 @@
    }
   },
   {
-   "slug": "grupo-dreams",
-   "nome": "Grupo Dreams",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/grupo-dreams/DRT",
-    "regra": "4 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "guess",
-   "nome": "Guess",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/guess/GSS",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "havaianas",
-   "nome": "Havaianas",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/havaianas/ALP",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "hering",
-   "nome": "Hering",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hering/HRG",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "hering-outlet",
-   "nome": "Hering Outlet",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hering-outlet/OUT",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "hero-seguro-celular",
    "nome": "Hero Seguro Celular",
    "categorias": [
@@ -2682,40 +1496,6 @@
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hero-seguro-celular/CLE",
     "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "hero-seguro-viagem",
-   "nome": "HERO SEGURO VIAGEM",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 18,
-    "pontosBase": 6,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hero/HRH",
-    "regra": "18 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "hertz-internacional",
-   "nome": "Hertz Internacional",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 6,
-    "escopo": "por dólar",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hertz-internacional/SGV",
-    "regra": "6 pontos por dólar"
    },
    "esfera": null
   },
@@ -2737,106 +1517,13 @@
    }
   },
   {
-   "slug": "home-angels",
-   "nome": "Home Angels",
-   "categorias": [
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 0.1,
-    "pontosBase": 0.1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/home-angels/ZAI",
-    "regra": "1 ponto a cada 10 reais"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "hope",
-   "nome": "Hope",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": 3,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hope/HPE",
-    "regra": "2 pontos por real · Clube Livelo: 3"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "hope-resort",
-   "nome": "Hope Resort",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hope-resort/RST",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "horas-magicas",
-   "nome": "Horas Magicas",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/horas-magicas/HMG",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "hot-beach",
-   "nome": "Hot Beach",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hot-beach/HBC",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "hoteis-com",
-   "nome": "Hoteis com",
+   "nome": "Hoteis.com",
    "categorias": [
     "viagem",
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/hoteis/HTC",
-    "regra": "Até 2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -2883,40 +1570,6 @@
    }
   },
   {
-   "slug": "imaginarium",
-   "nome": "Imaginarium",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/imaginarium/IMG",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "individual",
-   "nome": "Individual",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/individual/IND",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "insider",
    "nome": "insider",
    "categorias": [
@@ -2933,23 +1586,6 @@
     "url": "https://www.esfera.com.vc/p/insider/e000100341",
     "regra": "Até 14 pontos a cada real"
    }
-  },
-  {
-   "slug": "insider-store",
-   "nome": "Insider Store",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 12,
-    "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/insider-store/INS",
-    "regra": "Até 12 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "integral-medica",
@@ -3023,23 +1659,6 @@
    }
   },
   {
-   "slug": "john-john",
-   "nome": "John John",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/john-john/JOH",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "kabum",
    "nome": "Kabum!",
    "categorias": [
@@ -3071,15 +1690,7 @@
    "categorias": [
     "casa"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": 4,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/karsten/KRS",
-    "regra": "Até 2 pontos por real · Clube Livelo: 4"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -3106,23 +1717,6 @@
     "url": "https://www.esfera.com.vc/p/x/e000100765",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "klabin-foryou",
-   "nome": "Klabin ForYou",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/klabin/KLB",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "klubi-consorcio-auto",
@@ -3216,15 +1810,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/lacoste/LCT",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -3255,38 +1841,13 @@
    }
   },
   {
-   "slug": "le-lis",
-   "nome": "LE LIS",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/lelis/LLB",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "lego",
-   "nome": "LEGO",
+   "nome": "Lego",
    "categorias": [
     "casa",
     "infantil"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/lego/LEG",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -3354,123 +1915,13 @@
    }
   },
   {
-   "slug": "liga-vitoria-seguro-de-viagem",
-   "nome": "Liga Vitória - Seguro de Viagem",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/liga-vitoria-viagem/LSG",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "liga-vitoria-consorcio",
-   "nome": "Liga Vitória Consórcio",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 35,
-    "pontosBase": 35,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/liga-vitoria/LVC",
-    "regra": "Até 35 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "liga-vitoria-seguro-auto",
-   "nome": "Liga Vitória Seguro Auto",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/liga-vitoria-auto/LSA",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "liga-vitoria-seguro-de-vida",
-   "nome": "Liga Vitória Seguro de Vida",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/liga-vitoria/LSV",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "liga-vitoria-seguro-moto",
-   "nome": "Liga Vitória Seguro Moto",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/liga-vitoria-moto/LSM",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "liga-vitoria-seguro-residencial",
-   "nome": "Liga Vitória Seguro Residencial",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/liga-vitoria-residencial/LSR",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "live",
-   "nome": "LIVE!",
+   "nome": "Live!",
    "categorias": [
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/live-oficial/LVE",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -3487,15 +1938,7 @@
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/liz/CMR",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -3507,88 +1950,12 @@
    }
   },
   {
-   "slug": "localiza",
-   "nome": "Localiza",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/localiza/LCR",
-    "regra": "Até 4 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "localiza-assinatura",
-   "nome": "Localiza Assinatura",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/localiza-assinatura/LFL",
-    "regra": "4 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "localiza-internacional",
-   "nome": "Localiza Internacional",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 5,
-    "pontosBase": 5,
-    "escopo": "por dólar",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/localiza-internacional/LCI",
-    "regra": "5 pontos por dólar"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "loccitane",
-   "nome": "Loccitane",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/loccitane/PRV",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "loccitane-au-bresil",
-   "nome": "Loccitane au Bresil",
+   "nome": "Loccitane Au Bresil",
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/loccitane-au-bresil/LCC",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -3661,30 +2028,13 @@
     "moda"
    ],
    "livelo": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 8,
     "pontosBase": 3,
     "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
+    "promocao": true,
+    "pontosClube": 10,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/lojas-torra/TRR",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "loungerie",
-   "nome": "Loungerie",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/loungerie/LGR",
-    "regra": "1 ponto por real"
+    "regra": "8 pontos por real · Clube Livelo: 10"
    },
    "esfera": null
   },
@@ -3704,23 +2054,6 @@
     "url": "https://www.esfera.com.vc/p/luuna/e000100633",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "luxury-loyalty",
-   "nome": "Luxury Loyalty",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/luxury-loyalty/LLY",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "lyor",
@@ -3782,15 +2115,7 @@
     "casa",
     "mercado"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/magalu/MZL",
-    "regra": "Até 2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -3855,55 +2180,13 @@
    "esfera": null
   },
   {
-   "slug": "malwee",
-   "nome": "Malwee",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/malwee/MLW",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "mapfre-seguro-auto",
-   "nome": "MAPFRE Seguro Auto",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/mapfre/MPF",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "max-titanium",
    "nome": "Max Titanium",
    "categorias": [
     "esporte",
     "mercado"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/max-titanium/SUP",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -3913,23 +2196,6 @@
     "url": "https://www.esfera.com.vc/p/max-titanium/e000101036",
     "regra": "1 pontos a cada real"
    }
-  },
-  {
-   "slug": "meia-sola",
-   "nome": "Meia Sola",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/meia-sola/MSA",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "mercado-livre",
@@ -3969,43 +2235,17 @@
    }
   },
   {
-   "slug": "midea",
-   "nome": "Midea",
-   "categorias": [
-    "eletronicos",
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/midea/MDI",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "mistral",
    "nome": "Mistral",
    "categorias": [
     "mercado"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/mistral/MIS",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 11,
-    "pontosBase": 10,
+    "pontosBase": 11,
     "escopo": "loja toda",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/mistral/e000100108",
     "regra": "11 pontos a cada real"
@@ -4018,15 +2258,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/mizuno/VMZ",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4072,37 +2304,12 @@
    }
   },
   {
-   "slug": "mondaine",
-   "nome": "Mondaine",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 5,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": 8,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/mondaine/MDN",
-    "regra": "Até 5 pontos por real · Clube Livelo: 8"
-   },
-   "esfera": null
-  },
-  {
    "slug": "monte-carlo",
    "nome": "Monte Carlo",
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/montecarlo/MCV",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4112,23 +2319,6 @@
     "url": "https://www.esfera.com.vc/p/monte-carlo/e000100739",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "morana",
-   "nome": "Morana",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/morana/MRN",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "motorola",
@@ -4155,15 +2345,7 @@
     "viagem",
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/movida/MOV",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -4212,54 +2394,12 @@
    }
   },
   {
-   "slug": "mycon-consorcio-digital",
-   "nome": "Mycon Consórcio Digital",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 32,
-    "pontosBase": 32,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/mycon/MYC",
-    "regra": "Até 32 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "nars",
-   "nome": "Nars",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/nars/NRS",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "natura",
    "nome": "Natura",
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/natura/NTR",
-    "regra": "Até 4 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 10,
     "pontosBase": 2,
@@ -4304,15 +2444,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/netshoes/NTS",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 3,
     "pontosBase": 3,
@@ -4330,15 +2462,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/new-balance/NWB",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4356,15 +2480,7 @@
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/nike/NIK",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4412,20 +2528,12 @@
   },
   {
    "slug": "o-boticario",
-   "nome": "O Boticario",
+   "nome": "O Boticário",
    "categorias": [
     "beleza",
     "saude"
    ],
-   "livelo": {
-    "pontosPorReal": 7,
-    "pontosBase": 3,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/o-boticario/BOT",
-    "regra": "Até 7 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4437,55 +2545,13 @@
    }
   },
   {
-   "slug": "oceane",
-   "nome": "Oceane",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/oceane/OCN",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "oficina",
-   "nome": "Oficina",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/oficina/RZZ",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "olympikus",
    "nome": "Olympikus",
    "categorias": [
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/olympikus/OVC",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4514,40 +2580,6 @@
    }
   },
   {
-   "slug": "osklen",
-   "nome": "Osklen",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/osklen/OSK",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "ourocap",
-   "nome": "OuroCap",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 10,
-    "pontosBase": 10,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/ourocap/BRC",
-    "regra": "10 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "pacco",
    "nome": "PACCO",
    "categorias": [
@@ -4563,23 +2595,6 @@
     "url": "https://www.esfera.com.vc/p/pacco/e000101064",
     "regra": "3 pontos a cada 2 reais"
    }
-  },
-  {
-   "slug": "pado",
-   "nome": "Pado",
-   "categorias": [
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/pado/PDO",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "pague-menos",
@@ -4621,56 +2636,13 @@
    }
   },
   {
-   "slug": "petlove",
-   "nome": "Petlove",
-   "categorias": [
-    "pet"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/pet-love/PLV",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "petlove-saude",
-   "nome": "Petlove Saúde",
-   "categorias": [
-    "pet",
-    "saude"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 6,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/pet-love-saude/PVS",
-    "regra": "6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "petz",
    "nome": "Petz",
    "categorias": [
     "pet",
     "saude"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/petz/PTZ",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4699,23 +2671,6 @@
     "url": "https://www.esfera.com.vc/p/philco/e000101047",
     "regra": "1 pontos a cada 1 real"
    }
-  },
-  {
-   "slug": "piatan-natural",
-   "nome": "Piatan Natural",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/piatan-natural/PAT",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "pilao",
@@ -4753,23 +2708,6 @@
    }
   },
   {
-   "slug": "pneustore",
-   "nome": "PneuStore",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/pneu-store/CPX",
-    "regra": "Até 2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "polishop",
    "nome": "Polishop",
    "categorias": [
@@ -4802,40 +2740,6 @@
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/pontofrio/PTF",
     "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "portal-das-malas",
-   "nome": "Portal das Malas",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/portal-das-malas/PDM",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "portallar",
-   "nome": "Portallar",
-   "categorias": [
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/portallar/PLL",
-    "regra": "2 pontos por real"
    },
    "esfera": null
   },
@@ -4897,15 +2801,7 @@
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/posthaus/PTH",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4941,15 +2837,7 @@
     "mercado",
     "saude"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/probiotica/PBT",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -4959,23 +2847,6 @@
     "url": "https://www.esfera.com.vc/p/probiotica/e000101035",
     "regra": "1 pontos a cada real"
    }
-  },
-  {
-   "slug": "puket",
-   "nome": "Puket",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/puket/PKT",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
   },
   {
    "slug": "qatar-airways",
@@ -4995,23 +2866,6 @@
     "url": "https://www.esfera.com.vc/p/qatar-airways/e000101033",
     "regra": "1 pontos a cada 2 reais"
    }
-  },
-  {
-   "slug": "qcompra",
-   "nome": "Qcompra",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/qcompra/QCP",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "qualidoc",
@@ -5040,47 +2894,13 @@
     "beleza"
    ],
    "livelo": {
-    "pontosPorReal": 6,
+    "pontosPorReal": 3,
     "pontosBase": 3,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "escopo": "loja toda",
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/quem-disse-berenice/QDB",
-    "regra": "Até 6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "quero-passagem",
-   "nome": "Quero Passagem",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/quero-passagem/QPV",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "quero-quero",
-   "nome": "Quero-Quero",
-   "categorias": [
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/quero-quero/LQQ",
-    "regra": "1 ponto por real"
+    "regra": "3 pontos por real"
    },
    "esfera": null
   },
@@ -5090,15 +2910,7 @@
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/renner/RNN",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -5116,15 +2928,7 @@
     "viagem",
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 15,
-    "pontosBase": 5,
-    "escopo": "por dólar",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/rentcars/RTC",
-    "regra": "15 pontos por dólar"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 20,
     "pontosBase": 2,
@@ -5141,15 +2945,7 @@
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/reserva/RES",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -5161,37 +2957,12 @@
    }
   },
   {
-   "slug": "reservecar",
-   "nome": "Reservecar",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/reserve-car/RSC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "riachuelo",
    "nome": "Riachuelo",
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/riachuelo/RCH",
-    "regra": "3 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -5201,40 +2972,6 @@
     "url": "https://www.esfera.com.vc/p/riachuelo/e000100281",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "richards",
-   "nome": "Richards",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/richards/IRC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "salinas",
-   "nome": "Salinas",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/salinas/SLN",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "sam-s-club",
@@ -5268,23 +3005,6 @@
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club-e-commerce/ECO",
     "regra": "Até 1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "samsonite",
-   "nome": "Samsonite",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/samsonite/SMS",
-    "regra": "2 pontos por real"
    },
    "esfera": null
   },
@@ -5343,57 +3063,6 @@
    }
   },
   {
-   "slug": "scudoo-seguro-celular",
-   "nome": "Scudoo Seguro Celular",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/scudoo/SIO",
-    "regra": "4 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "seculus",
-   "nome": "Seculus",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 5,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": 8,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/seculus/SCL",
-    "regra": "Até 5 pontos por real · Clube Livelo: 8"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "seguro-residencial-mapfre",
-   "nome": "Seguro Residencial MAPFRE",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/mapfre-residencial/MSR",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "seguro-viagem-bradesco",
    "nome": "Seguro Viagem Bradesco",
    "categorias": [
@@ -5416,15 +3085,7 @@
    "categorias": [
     "beleza"
    ],
-   "livelo": {
-    "pontosPorReal": 7,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/sephora/SPR",
-    "regra": "7 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -5434,23 +3095,6 @@
     "url": "https://www.esfera.com.vc/p/sephora/e000101063",
     "regra": "1 pontos a cada 1 real"
    }
-  },
-  {
-   "slug": "seus-ingressos",
-   "nome": "Seus Ingressos",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/seus-ingressos/SIN",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "shein",
@@ -5479,40 +3123,6 @@
     "url": "https://www.esfera.com.vc/p/shein/e000101052",
     "regra": "1 pontos a cada real"
    }
-  },
-  {
-   "slug": "shiseido",
-   "nome": "Shiseido",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/shiseido/SHS",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "shoestock",
-   "nome": "Shoestock",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/shoestock/NSC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "shop2gether",
@@ -5561,23 +3171,6 @@
    }
   },
   {
-   "slug": "sixt",
-   "nome": "Sixt",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/sixt/SXT",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "slow-beauty",
    "nome": "Slow Beauty",
    "categorias": [
@@ -5613,40 +3206,6 @@
    }
   },
   {
-   "slug": "speedo",
-   "nome": "Speedo",
-   "categorias": [
-    "esporte"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": 4,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/speedo/SPD",
-    "regra": "2 pontos por real · Clube Livelo: 4"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "spicy",
-   "nome": "Spicy",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/spicy/MCB",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "stanley",
    "nome": "Stanley",
    "categorias": [
@@ -5663,23 +3222,6 @@
     "url": "https://www.esfera.com.vc/p/stanley/e000100631",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "studio-z",
-   "nome": "Studio Z",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/studioz/STZ",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "suhai-seguradora",
@@ -5733,57 +3275,6 @@
    "esfera": null
   },
   {
-   "slug": "summerville",
-   "nome": "Summerville",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/summerville/PPH",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "supernosso",
-   "nome": "Supernosso",
-   "categorias": [
-    "mercado"
-   ],
-   "livelo": {
-    "pontosPorReal": 0.33,
-    "pontosBase": 0.33,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/supernosso/SPN",
-    "regra": "1 ponto a cada 3 reais"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "technos",
-   "nome": "Technos",
-   "categorias": [
-    "eletronicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/technos/TEC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "telhanorte",
    "nome": "Telhanorte",
    "categorias": [
@@ -5793,10 +3284,10 @@
     "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 3,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/telhanorte/TLN",
-    "regra": "1 ponto por real · Clube Livelo: 3"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -5838,27 +3329,10 @@
    }
   },
   {
-   "slug": "thule",
-   "nome": "Thule",
+   "slug": "truss",
+   "nome": "Truss",
    "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/thule/THL",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "tia-sonia",
-   "nome": "Tia Sônia",
-   "categorias": [
-    "mercado"
+    "beleza"
    ],
    "livelo": {
     "pontosPorReal": 3,
@@ -5866,127 +3340,8 @@
     "escopo": "loja toda",
     "promocao": false,
     "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/tia-sonia/AMT",
-    "regra": "3 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "tim",
-   "nome": "TIM",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 6,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/tim/TIM",
-    "regra": "6 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "tokio-marine-seguros",
-   "nome": "Tokio Marine Seguros",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 12,
-    "pontosBase": 10,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/tokio-marine/TOM",
-    "regra": "12 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "top-moveis",
-   "nome": "Top Móveis",
-   "categorias": [
-    "casa"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/top-moveis/TMS",
-    "regra": "1 ponto por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "travelex",
-   "nome": "Travelex",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "por dólar",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/travelex/TSS",
-    "regra": "1 ponto por dólar"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "tripchip",
-   "nome": "TripChip",
-   "categorias": [
-    "viagem"
-   ],
-   "livelo": {
-    "pontosPorReal": 5,
-    "pontosBase": 5,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/tripchip/SKA",
-    "regra": "5 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "trocafy",
-   "nome": "Trocafy",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": 2,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/trocafy/ALD",
-    "regra": "1 ponto por real · Clube Livelo: 2"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "truss",
-   "nome": "Truss",
-   "categorias": [
-    "beleza"
-   ],
-   "livelo": {
-    "pontosPorReal": 6,
-    "pontosBase": 3,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/truss/TUS",
-    "regra": "Até 6 pontos por real"
+    "regra": "3 pontos por real"
    },
    "esfera": null
   },
@@ -6008,38 +3363,13 @@
    }
   },
   {
-   "slug": "umbro",
-   "nome": "Umbro",
-   "categorias": [
-    "outros"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/umbro/FIL",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "under-armour",
    "nome": "Under Armour",
    "categorias": [
     "moda",
     "esporte"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/under-armour/VCA",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -6057,15 +3387,7 @@
     "viagem",
     "servicos"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/unidas/UND",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -6075,23 +3397,6 @@
     "url": "https://www.esfera.com.vc/p/unidas/e000100109",
     "regra": "Até 2 pontos a cada real"
    }
-  },
-  {
-   "slug": "universal-assistance-seguro-viagem",
-   "nome": "Universal Assistance – Seguro Viagem",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 12,
-    "pontosBase": 6,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/universal-assistance/AST",
-    "regra": "12 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "utensilios-do-chef",
@@ -6117,15 +3422,7 @@
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/vivara/VVR",
-    "regra": "1 ponto por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 1,
     "pontosBase": 1,
@@ -6135,23 +3432,6 @@
     "url": "https://www.esfera.com.vc/p/vivara/e000100715",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "vr-collezioni",
-   "nome": "VR Collezioni",
-   "categorias": [
-    "moda"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/vr-collezioni/VRC",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "wala-place",
@@ -6191,23 +3471,6 @@
    }
   },
   {
-   "slug": "wise-up",
-   "nome": "Wise UP",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/wise-up/WSP",
-    "regra": "2 pontos por real"
-   },
-   "esfera": null
-  },
-  {
    "slug": "world-wine",
    "nome": "World Wine",
    "categorias": [
@@ -6243,19 +3506,11 @@
   },
   {
    "slug": "yvy",
-   "nome": "Yvy",
+   "nome": "YvY",
    "categorias": [
     "mercado"
    ],
-   "livelo": {
-    "pontosPorReal": 3,
-    "pontosBase": 3,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/yvy/YVY",
-    "regra": "3 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
@@ -6272,15 +3527,7 @@
    "categorias": [
     "moda"
    ],
-   "livelo": {
-    "pontosPorReal": 2,
-    "pontosBase": 2,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/zattini/ZTN",
-    "regra": "2 pontos por real"
-   },
+   "livelo": null,
    "esfera": {
     "pontosPorReal": 3,
     "pontosBase": 3,
@@ -6419,36 +3666,6 @@
    "validaAte": null,
    "campanha": null,
    "url": "https://www.esfera.com.vc/p/turkish-miles-and-go/e000200000"
-  },
-  {
-   "programa": "livelo",
-   "destino": "LATAM Pass",
-   "paridade": null,
-   "bonusPercentual": 0,
-   "bonusMinimo": 0,
-   "validaAte": null,
-   "campanha": null,
-   "url": "https://www.livelo.com.br/livelo-para-parceiros/latam/MTPTransfer"
-  },
-  {
-   "programa": "livelo",
-   "destino": "Smiles",
-   "paridade": null,
-   "bonusPercentual": 80,
-   "bonusMinimo": 5,
-   "validaAte": "2026-12-10",
-   "campanha": "Válido das 10h do dia 09/12 às 23h59 do dia 10/12/2026. 40% bônus para todos os clientes. 80% de bônus para Assinantes do Clube Smiles, Cliente Diamante ou Magno. O bônus da promoção é limitado a 300. 000 milhas bônus por CPF e Conta Família. Pontos creditados até 10 dias úteis após a transferência. Bônus válidos por 12 meses. * Obrigatório o cadastro na promoção para recebimento das milhas bônus. + Cupom de 77,5% OFF para comprar milhas Smiles. Cupom de compras de milhas é válido somente para a",
-   "url": "https://www.livelo.com.br/livelo-para-parceiros/smiles/SMLTransfer"
-  },
-  {
-   "programa": "livelo",
-   "destino": "Azul Fidelidade",
-   "paridade": null,
-   "bonusPercentual": 0,
-   "bonusMinimo": 0,
-   "validaAte": null,
-   "campanha": null,
-   "url": "https://www.livelo.com.br/livelo-para-parceiros/azul/AZLTransfer"
   }
  ]
 }
