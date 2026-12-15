@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-15T08:11:41.421Z",
+ "coletadoEm": "2026-12-15T12:28:31.088Z",
  "data": "2026-12-15",
  "totais": {
   "livelo": 51,
-  "esfera": 154,
-  "lojas": 193
+  "esfera": 153,
+  "lojas": 192
  },
  "lojas": [
   {
@@ -1800,25 +1800,6 @@
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/lacoste/e000100721",
     "regra": "Até 1 pontos a cada real"
-   }
-  },
-  {
-   "slug": "latam-airlines",
-   "nome": "LATAM Airlines",
-   "categorias": [
-    "viagem",
-    "infantil",
-    "servicos"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 0.5,
-    "pontosBase": 0.5,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/latam-airlines/e000101028",
-    "regra": "1 pontos a cada 2 reais"
    }
   },
   {
