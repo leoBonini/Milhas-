@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-16T09:40:30.424Z",
+ "coletadoEm": "2026-12-16T20:07:30.619Z",
  "data": "2026-12-16",
  "totais": {
   "livelo": 51,
@@ -458,13 +458,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 0.67,
     "pontosBase": 0.5,
     "escopo": "loja toda",
     "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/buser/e000101031",
-    "regra": "3 pontos a cada 1 real"
+    "regra": "2 pontos a cada 3 reais"
    }
   },
   {
@@ -1506,13 +1506,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
+    "pontosPorReal": 1,
+    "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/hoteiscom/e000100148",
-    "regra": "De 3 a 4 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -1673,13 +1673,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 3,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/karsten/e000100768",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "Até 3 pontos a cada real"
    }
   },
   {
@@ -3351,13 +3351,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 8,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/unidas/e000100109",
-    "regra": "Até 2 pontos a cada real"
+    "regra": "Até 8 pontos a cada real"
    }
   },
   {
