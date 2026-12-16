@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-12-15T15:52:52.221Z",
- "data": "2026-12-15",
+ "coletadoEm": "2026-12-16T04:55:15.255Z",
+ "data": "2026-12-16",
  "totais": {
   "livelo": 51,
   "esfera": 153,
@@ -1285,13 +1285,13 @@
     "livros"
    ],
    "livelo": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 4,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST",
-    "regra": "Até 2 pontos por real"
+    "regra": "Até 4 pontos por real"
    },
    "esfera": {
     "pontosPorReal": 2,
@@ -1507,9 +1507,9 @@
    "livelo": null,
    "esfera": {
     "pontosPorReal": 4,
-    "pontosBase": 1,
+    "pontosBase": 4,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/hoteiscom/e000100148",
     "regra": "De 3 a 4 pontos a cada real"
@@ -2860,9 +2860,9 @@
     "pontosBase": 3,
     "escopo": "loja toda",
     "promocao": true,
-    "pontosClube": 8,
+    "pontosClube": 6,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/quem-disse-berenice/QDB",
-    "regra": "3 pontos por real · Clube Livelo: 8"
+    "regra": "3 pontos por real · Clube Livelo: 6"
    },
    "esfera": null
   },
@@ -3301,9 +3301,9 @@
     "pontosBase": 3,
     "escopo": "loja toda",
     "promocao": true,
-    "pontosClube": 8,
+    "pontosClube": 6,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/truss/TUS",
-    "regra": "3 pontos por real · Clube Livelo: 8"
+    "regra": "3 pontos por real · Clube Livelo: 6"
    },
    "esfera": null
   },
