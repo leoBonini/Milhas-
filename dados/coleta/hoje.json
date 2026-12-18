@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-12-18T01:07:14.748Z",
- "data": "2026-12-17",
+ "coletadoEm": "2026-12-18T16:35:27.881Z",
+ "data": "2026-12-18",
  "totais": {
   "livelo": 51,
   "esfera": 154,
@@ -33,13 +33,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 4,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/adidas/e000100725",
-    "regra": "Até 4 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -509,13 +509,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 10,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/camicado/e000100116",
-    "regra": "Até 10 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -546,13 +546,13 @@
     "mercado"
    ],
    "livelo": {
-    "pontosPorReal": 8,
+    "pontosPorReal": 1,
     "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "escopo": "loja toda",
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour/CRM",
-    "regra": "Até 8 pontos por real"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -1285,22 +1285,22 @@
     "livros"
    ],
    "livelo": {
-    "pontosPorReal": 4,
-    "pontosBase": 2,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST",
-    "regra": "Até 4 pontos por real"
-   },
-   "esfera": {
     "pontosPorReal": 2,
     "pontosBase": 2,
-    "escopo": "até (varia por produto ou cliente)",
+    "escopo": "até (varia por produto ou categoria)",
     "promocao": false,
     "pontosClube": null,
+    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST",
+    "regra": "Até 2 pontos por real"
+   },
+   "esfera": {
+    "pontosPorReal": 4,
+    "pontosBase": 2,
+    "escopo": "até (varia por produto ou cliente)",
+    "promocao": true,
+    "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/fastshop/e000100585",
-    "regra": "Até 2 pontos a cada real"
+    "regra": "Até 4 pontos a cada real"
    }
   },
   {
@@ -2223,13 +2223,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
+    "pontosPorReal": 10,
+    "pontosBase": 10,
     "escopo": "loja toda",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/mistral/e000100108",
-    "regra": "1 pontos a cada real"
+    "regra": "Até 10 pontos a cada real"
    }
   },
   {
@@ -3142,13 +3142,13 @@
     "regra": "Até 2 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 5,
-    "pontosBase": 1,
+    "pontosPorReal": 2,
+    "pontosBase": 0.5,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/shopee/e000100697",
-    "regra": "Até 5 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -3370,13 +3370,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 8,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/unidas/e000100109",
-    "regra": "Até 8 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -3406,9 +3406,9 @@
    "livelo": null,
    "esfera": {
     "pontosPorReal": 5,
-    "pontosBase": 1,
+    "pontosBase": 5,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/vivara/e000100715",
     "regra": "Até 5 pontos a cada real"
@@ -3475,13 +3475,13 @@
     "outros"
    ],
    "livelo": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 6,
     "pontosBase": 2,
     "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
+    "promocao": true,
+    "pontosClube": 10,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/xtrem/XTR",
-    "regra": "2 pontos por real"
+    "regra": "6 pontos por real · Clube Livelo: 10"
    },
    "esfera": null
   },
