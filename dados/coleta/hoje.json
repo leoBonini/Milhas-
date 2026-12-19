@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-12-19T00:58:35.518Z",
- "data": "2026-12-18",
+ "coletadoEm": "2026-12-19T15:40:17.414Z",
+ "data": "2026-12-19",
  "totais": {
   "livelo": 51,
   "esfera": 154,
@@ -219,13 +219,13 @@
     "servicos"
    ],
    "livelo": {
-    "pontosPorReal": 9,
+    "pontosPorReal": 6,
     "pontosBase": 6,
     "escopo": "loja toda",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/assinatura-coffemais/ASS",
-    "regra": "9 pontos por real"
+    "regra": "6 pontos por real"
    },
    "esfera": null
   },
@@ -2878,10 +2878,10 @@
     "pontosPorReal": 3,
     "pontosBase": 3,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 6,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/quem-disse-berenice/QDB",
-    "regra": "3 pontos por real · Clube Livelo: 6"
+    "regra": "3 pontos por real"
    },
    "esfera": null
   },
@@ -3319,10 +3319,10 @@
     "pontosPorReal": 3,
     "pontosBase": 3,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 6,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/truss/TUS",
-    "regra": "3 pontos por real · Clube Livelo: 6"
+    "regra": "3 pontos por real"
    },
    "esfera": null
   },
