@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-22T17:49:09.746Z",
+ "coletadoEm": "2026-12-22T21:15:22.074Z",
  "data": "2026-12-22",
  "totais": {
-  "livelo": 51,
+  "livelo": 52,
   "esfera": 153,
-  "lojas": 192
+  "lojas": 193
  },
  "lojas": [
   {
@@ -3515,6 +3515,23 @@
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/zeedog/ZDG",
     "regra": "2 pontos por real"
+   },
+   "esfera": null
+  },
+  {
+   "slug": "zupper",
+   "nome": "Zupper",
+   "categorias": [
+    "outros"
+   ],
+   "livelo": {
+    "pontosPorReal": 1,
+    "pontosBase": 1,
+    "escopo": "loja toda",
+    "promocao": false,
+    "pontosClube": null,
+    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/zupper/ZUP",
+    "regra": "1 ponto por real"
    },
    "esfera": null
   }
