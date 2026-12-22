@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-22T02:58:02.994Z",
- "data": "2026-12-21",
+ "coletadoEm": "2026-12-22T17:49:09.746Z",
+ "data": "2026-12-22",
  "totais": {
   "livelo": 51,
-  "esfera": 152,
-  "lojas": 191
+  "esfera": 153,
+  "lojas": 192
  },
  "lojas": [
   {
@@ -670,13 +670,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 10,
-    "pontosBase": 10,
+    "pontosPorReal": 4,
+    "pontosBase": 4,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/coffeemais/e000100414",
-    "regra": "Até 10 pontos a cada real"
+    "regra": "Até 4 pontos a cada real"
    }
   },
   {
@@ -869,6 +869,25 @@
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/disney-plus/e000101058",
     "regra": "2 pontos a cada real"
+   }
+  },
+  {
+   "slug": "dolce-gusto",
+   "nome": "Dolce Gusto",
+   "categorias": [
+    "eletronicos",
+    "casa",
+    "mercado"
+   ],
+   "livelo": null,
+   "esfera": {
+    "pontosPorReal": 1,
+    "pontosBase": 1,
+    "escopo": "até (varia por produto ou cliente)",
+    "promocao": false,
+    "pontosClube": null,
+    "url": "https://www.esfera.com.vc/p/dolce-gusto/e000100741",
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -1294,13 +1313,13 @@
     "regra": "Até 3 pontos por real"
    },
    "esfera": {
-    "pontosPorReal": 4,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/fastshop/e000100585",
-    "regra": "Até 4 pontos a cada real"
+    "regra": "Até 2 pontos a cada real"
    }
   },
   {
@@ -1506,13 +1525,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 4,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/hoteiscom/e000100148",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "Até 4 pontos a cada real"
    }
   },
   {
@@ -1559,13 +1578,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 13,
-    "pontosBase": 13,
+    "pontosPorReal": 3,
+    "pontosBase": 3,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/insider/e000100341",
-    "regra": "Até 13 pontos a cada real"
+    "regra": "Até 3 pontos a cada real"
    }
   },
   {
@@ -1867,13 +1886,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 4,
+    "pontosPorReal": 2,
     "pontosBase": 1,
     "escopo": "loja toda",
     "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/live/e000101020",
-    "regra": "4 pontos a cada real"
+    "regra": "2 pontos a cada real"
    }
   },
   {
@@ -2660,13 +2679,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 4,
     "pontosBase": 3,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/polishop/e000100264",
-    "regra": "Até 3 pontos a cada real"
+    "regra": "Até 4 pontos a cada real"
    }
   },
   {
@@ -3050,13 +3069,13 @@
     "esporte"
    ],
    "livelo": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 3,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/shein/RAK",
-    "regra": "1 ponto por real"
+    "regra": "3 pontos por real"
    },
    "esfera": {
     "pontosPorReal": 1,
@@ -3369,9 +3388,9 @@
    "livelo": null,
    "esfera": {
     "pontosPorReal": 5,
-    "pontosBase": 1,
+    "pontosBase": 5,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/vivara/e000100715",
     "regra": "Até 5 pontos a cada real"
@@ -3438,13 +3457,13 @@
     "outros"
    ],
    "livelo": {
-    "pontosPorReal": 6,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 10,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/xtrem/XTR",
-    "regra": "6 pontos por real · Clube Livelo: 10"
+    "regra": "2 pontos por real"
    },
    "esfera": null
   },
