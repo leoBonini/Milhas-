@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-23T17:41:37.563Z",
+ "coletadoEm": "2026-12-23T21:05:02.837Z",
  "data": "2026-12-23",
  "totais": {
   "livelo": 51,
@@ -1953,13 +1953,13 @@
     "casa"
    ],
    "livelo": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 4,
     "pontosBase": 1,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
+    "escopo": "até (varia por produto ou categoria)",
+    "promocao": true,
+    "pontosClube": 6,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/loja-do-mecanico/LMC",
-    "regra": "1 ponto por real"
+    "regra": "Até 4 pontos por real · Clube Livelo: 6"
    },
    "esfera": null
   },
