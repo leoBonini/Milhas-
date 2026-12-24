@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-12-24T02:06:43.311Z",
- "data": "2026-12-23",
+ "coletadoEm": "2026-12-24T17:30:38.599Z",
+ "data": "2026-12-24",
  "totais": {
   "livelo": 51,
   "esfera": 153,
@@ -546,13 +546,13 @@
     "mercado"
    ],
    "livelo": {
-    "pontosPorReal": 7,
+    "pontosPorReal": 1,
     "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "escopo": "loja toda",
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour/CRM",
-    "regra": "Até 7 pontos por real"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -670,8 +670,8 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
+    "pontosPorReal": 9,
+    "pontosBase": 9,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
@@ -1144,13 +1144,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 5,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/emma/e000100699",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "Até 5 pontos a cada real"
    }
   },
   {
@@ -1304,13 +1304,13 @@
     "livros"
    ],
    "livelo": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST",
-    "regra": "Até 3 pontos por real"
+    "regra": "Até 2 pontos por real"
    },
    "esfera": {
     "pontosPorReal": 3,
@@ -2943,13 +2943,13 @@
     "mercado"
    ],
    "livelo": {
-    "pontosPorReal": 84,
+    "pontosPorReal": 14,
     "pontosBase": 14,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "escopo": "loja toda",
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/sams-club/WMB",
-    "regra": "Até 84 pontos por real"
+    "regra": "14 pontos por real"
    },
    "esfera": null
   },
