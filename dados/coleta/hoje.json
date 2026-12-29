@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-29T04:05:28.566Z",
+ "coletadoEm": "2026-12-29T18:28:27.093Z",
  "data": "2026-12-29",
  "totais": {
   "livelo": 51,
-  "esfera": 153,
-  "lojas": 192
+  "esfera": 145,
+  "lojas": 184
  },
  "lojas": [
   {
@@ -784,24 +784,6 @@
    }
   },
   {
-   "slug": "darkness",
-   "nome": "Darkness",
-   "categorias": [
-    "esporte",
-    "mercado"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 3,
-    "pontosBase": 1.5,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/darkness/e000101040",
-    "regra": "3 pontos a cada 1 real"
-   }
-  },
-  {
    "slug": "decathlon",
    "nome": "Decathlon",
    "categorias": [
@@ -828,13 +810,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 1,
-    "pontosBase": 1,
+    "pontosPorReal": 4,
+    "pontosBase": 4,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/decolar/e000100402",
-    "regra": "Até 1 pontos a cada real"
+    "regra": "Até 4 pontos a cada real"
    }
   },
   {
@@ -1035,24 +1017,6 @@
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/dutra-maquinas/e000100626",
     "regra": "Até 1 pontos a cada real"
-   }
-  },
-  {
-   "slug": "dux",
-   "nome": "DUX",
-   "categorias": [
-    "esporte",
-    "mercado"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 1.5,
-    "pontosBase": 1.5,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/dux/e000101039",
-    "regra": "3 pontos a cada 2 reais"
    }
   },
   {
@@ -1274,25 +1238,6 @@
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/farm-rio/e000101050",
     "regra": "1 pontos a cada 1 real"
-   }
-  },
-  {
-   "slug": "farmacias-sao-joao",
-   "nome": "Farmácias São João",
-   "categorias": [
-    "esporte",
-    "mercado",
-    "saude"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 1.5,
-    "pontosBase": 1.5,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/farmacias-sao-joao/e000101046",
-    "regra": "3 pontos a cada 2 reais"
    }
   },
   {
@@ -1525,13 +1470,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 4,
-    "pontosBase": 4,
+    "pontosPorReal": 1,
+    "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/hoteiscom/e000100148",
-    "regra": "Até 4 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -1585,24 +1530,6 @@
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/insider/e000100341",
     "regra": "Até 11 pontos a cada real"
-   }
-  },
-  {
-   "slug": "integral-medica",
-   "nome": "Integral Médica",
-   "categorias": [
-    "esporte",
-    "mercado"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 3,
-    "pontosBase": 1.5,
-    "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/integral-medica/e000101042",
-    "regra": "3 pontos a cada 1 real"
    }
   },
   {
@@ -1962,27 +1889,6 @@
     "regra": "1 ponto por real"
    },
    "esfera": null
-  },
-  {
-   "slug": "lojas-colombo",
-   "nome": "Lojas Colombo",
-   "categorias": [
-    "eletronicos",
-    "moda",
-    "casa",
-    "mercado",
-    "livros"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 0.5,
-    "pontosBase": 0.5,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/lojas-colombo/e000101045",
-    "regra": "1 pontos a cada 2 reais"
-   }
   },
   {
    "slug": "lojas-torra",
@@ -2427,13 +2333,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 1,
+    "pontosPorReal": 2,
     "pontosBase": 1,
     "escopo": "loja toda",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/new-balance/e000100555",
-    "regra": "1 pontos a cada real"
+    "regra": "2 pontos a cada real"
    }
   },
   {
@@ -2445,31 +2351,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 6,
+    "pontosPorReal": 1,
     "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/nike/e000100480",
-    "regra": "Até 6 pontos a cada real"
-   }
-  },
-  {
-   "slug": "nutrify",
-   "nome": "Nutrify",
-   "categorias": [
-    "esporte",
-    "mercado"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 1.5,
-    "pontosBase": 1.5,
-    "escopo": "loja toda",
     "promocao": false,
     "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/nutrify/e000101038",
-    "regra": "3 pontos a cada 2 reais"
+    "url": "https://www.esfera.com.vc/p/nike/e000100480",
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -2972,25 +2860,6 @@
    "esfera": null
   },
   {
-   "slug": "samsung",
-   "nome": "Samsung",
-   "categorias": [
-    "eletronicos",
-    "casa",
-    "livros"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 0.5,
-    "pontosBase": 0.5,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/samsung/e000101044",
-    "regra": "1 pontos a cada 2 reais"
-   }
-  },
-  {
    "slug": "santander-shopping",
    "nome": "Santander Shopping",
    "categorias": [
@@ -3257,24 +3126,6 @@
    }
   },
   {
-   "slug": "the-north-face",
-   "nome": "The North Face",
-   "categorias": [
-    "moda",
-    "esporte"
-   ],
-   "livelo": null,
-   "esfera": {
-    "pontosPorReal": 1.5,
-    "pontosBase": 1.5,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.esfera.com.vc/p/the-north-face/e000101024",
-    "regra": "3 pontos a cada 2 reais"
-   }
-  },
-  {
    "slug": "truss",
    "nome": "Truss",
    "categorias": [
@@ -3370,13 +3221,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 5,
-    "pontosBase": 5,
+    "pontosPorReal": 1,
+    "pontosBase": 1,
     "escopo": "até (varia por produto ou cliente)",
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/vivara/e000100715",
-    "regra": "Até 5 pontos a cada real"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
