@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-12-30T02:21:17.398Z",
- "data": "2026-12-29",
+ "coletadoEm": "2026-12-30T18:13:25.276Z",
+ "data": "2026-12-30",
  "totais": {
   "livelo": 51,
   "esfera": 145,
@@ -148,13 +148,13 @@
     "outros"
    ],
    "livelo": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 6,
     "pontosBase": 2,
     "escopo": "loja toda",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/american-tourister/AMN",
-    "regra": "2 pontos por real"
+    "regra": "6 pontos por real"
    },
    "esfera": null
   },
@@ -3291,13 +3291,13 @@
     "outros"
    ],
    "livelo": {
-    "pontosPorReal": 2,
+    "pontosPorReal": 6,
     "pontosBase": 2,
     "escopo": "loja toda",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/xtrem/XTR",
-    "regra": "2 pontos por real"
+    "regra": "6 pontos por real"
    },
    "esfera": null
   },
