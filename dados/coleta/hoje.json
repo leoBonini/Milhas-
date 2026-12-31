@@ -1,6 +1,6 @@
 {
- "coletadoEm": "2026-12-31T02:04:07.287Z",
- "data": "2026-12-30",
+ "coletadoEm": "2026-12-31T18:21:23.054Z",
+ "data": "2026-12-31",
  "totais": {
   "livelo": 51,
   "esfera": 145,
@@ -546,13 +546,13 @@
     "mercado"
    ],
    "livelo": {
-    "pontosPorReal": 6,
+    "pontosPorReal": 1,
     "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "escopo": "loja toda",
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour/CRM",
-    "regra": "Até 6 pontos por real"
+    "regra": "1 ponto por real"
    },
    "esfera": null
   },
@@ -909,13 +909,13 @@
    ],
    "livelo": null,
    "esfera": {
-    "pontosPorReal": 0.25,
+    "pontosPorReal": 1,
     "pontosBase": 0.25,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": false,
+    "promocao": true,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/drogaria-araujo/e000100482",
-    "regra": "Até 1 pontos a cada 4 reais"
+    "regra": "Até 1 pontos a cada real"
    }
   },
   {
@@ -1249,13 +1249,13 @@
     "livros"
    ],
    "livelo": {
-    "pontosPorReal": 3,
+    "pontosPorReal": 2,
     "pontosBase": 2,
     "escopo": "até (varia por produto ou categoria)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST",
-    "regra": "Até 3 pontos por real"
+    "regra": "Até 2 pontos por real"
    },
    "esfera": {
     "pontosPorReal": 2,
