@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2027-01-01T02:20:29.359Z",
- "data": "2026-12-31",
+ "coletadoEm": "2027-01-01T18:41:32.760Z",
+ "data": "2027-01-01",
  "totais": {
-  "livelo": 51,
+  "livelo": 49,
   "esfera": 145,
-  "lojas": 184
+  "lojas": 182
  },
  "lojas": [
   {
@@ -459,7 +459,7 @@
    "livelo": null,
    "esfera": {
     "pontosPorReal": 0.67,
-    "pontosBase": 0.5,
+    "pontosBase": 0.67,
     "escopo": "loja toda",
     "promocao": true,
     "pontosClube": null,
@@ -634,13 +634,13 @@
     "servicos"
    ],
    "livelo": {
-    "pontosPorReal": 20,
+    "pontosPorReal": 8,
     "pontosBase": 8,
     "escopo": "loja toda",
-    "promocao": true,
-    "pontosClube": 25,
+    "promocao": false,
+    "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/clube-bancorbras/BCR",
-    "regra": "20 pontos por real · Clube Livelo: 25"
+    "regra": "8 pontos por real"
    },
    "esfera": null
   },
@@ -1620,9 +1620,9 @@
    "livelo": null,
    "esfera": {
     "pontosPorReal": 3,
-    "pontosBase": 1,
+    "pontosBase": 3,
     "escopo": "até (varia por produto ou cliente)",
-    "promocao": true,
+    "promocao": false,
     "pontosClube": null,
     "url": "https://www.esfera.com.vc/p/karsten/e000100768",
     "regra": "Até 3 pontos a cada real"
@@ -1658,23 +1658,6 @@
     "promocao": false,
     "pontosClube": null,
     "url": "https://www.livelo.com.br/juntar-pontos/parceiros/klubi-auto/AUT",
-    "regra": "Até 40 pontos por real"
-   },
-   "esfera": null
-  },
-  {
-   "slug": "klubi-consorcio-celular",
-   "nome": "Klubi Consórcio Celular",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 40,
-    "pontosBase": 1,
-    "escopo": "até (varia por produto ou categoria)",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/klubi-celular/KLU",
     "regra": "Até 40 pontos por real"
    },
    "esfera": null
@@ -2893,23 +2876,6 @@
     "url": "https://www.esfera.com.vc/p/schutz/e000100722",
     "regra": "Até 1 pontos a cada real"
    }
-  },
-  {
-   "slug": "seguro-viagem-bradesco",
-   "nome": "Seguro Viagem Bradesco",
-   "categorias": [
-    "servicos"
-   ],
-   "livelo": {
-    "pontosPorReal": 10,
-    "pontosBase": 10,
-    "escopo": "loja toda",
-    "promocao": false,
-    "pontosClube": null,
-    "url": "https://www.livelo.com.br/juntar-pontos/parceiros/seguro-viagem-bradesco/BVP",
-    "regra": "10 pontos por real"
-   },
-   "esfera": null
   },
   {
    "slug": "sephora",
